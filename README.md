@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
+| [2301-match-substring-after-replacement](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0778-swim-in-rising-water](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/0778-swim-in-rising-water) |
 | [1254-number-of-closed-islands](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
+| [2301-match-substring-after-replacement](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/3665-twisted-mirror-path-count) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -131,4 +133,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+## Hash Table
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
