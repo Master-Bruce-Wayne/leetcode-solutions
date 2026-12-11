@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0778-swim-in-rising-water](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/0778-swim-in-rising-water) |
 | [1254-number-of-closed-islands](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [2256-minimum-average-difference](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/3665-twisted-mirror-path-count) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## String Matching
 |  |
@@ -146,4 +148,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Master-Bruce-Wayne/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
